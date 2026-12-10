@@ -28,12 +28,12 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="meta">App: <strong>Healnest</strong> &middot; Effective date: <strong>2 June 2026</strong> &middot; Last updated: <strong>2 June 2026</strong></p>
+<p class="meta">App: <strong>Healnest</strong> &middot; Effective date: <strong>2 June 2026</strong> &middot; Last updated: <strong>10 December 2026</strong></p>
 
-<p>This Privacy Policy explains how <strong>Healnest</strong> (“the App”, “we”, “us”) handles your information. Healnest is a privacy-first, offline health &amp; fitness tracker. <strong>We designed the App so that your personal health data stays on your device.</strong></p>
+<p>This Privacy Policy explains how <strong>Healnest</strong> (“the App”, “we”, “us”) handles your information. Healnest is a privacy-first health &amp; fitness tracker. <strong>We designed the App so that your health diary stays on your device.</strong></p>
 
 <div class="note">
-<strong>Short version:</strong> Healnest stores your data only on your phone. We do not run servers for your health data, we do not have user accounts, and we do not sell, rent, or share your personal data. We do not use advertising or analytics SDKs.
+<strong>Short version:</strong> Your health diary is stored on your phone. We have no user accounts, no advertising and no analytics SDKs, and we do not sell your data. A few optional features use outside services. The main one is meal photo analysis, which sends the photo you choose to an AI provider (section 5).
 </div>
 
 <h2>1. Data stored on your device</h2>
@@ -41,7 +41,7 @@
 <ul>
   <li>Profile details you choose to enter (e.g. name, age, sex, height, weight, goals)</li>
   <li>Steps and activity, water intake, calories &amp; meals, sleep, BMI history, workouts</li>
-  <li>Period &amp; cycle entries and symptoms, breathing sessions</li>
+  <li>Breathing sessions</li>
   <li>Health metrics you log (e.g. blood pressure, glucose, heart rate, temperature)</li>
   <li>Reminders and app settings</li>
 </ul>
@@ -57,7 +57,27 @@
 <p>Healnest offers optional paid subscriptions and a one-time purchase. Payments are processed by <strong>Apple</strong> (App Store) or <strong>Google</strong> (Google Play) — we never receive or store your payment card details.</p>
 <p>To manage purchases and unlock features across reinstalls, we use <strong>RevenueCat, Inc.</strong> as our subscription infrastructure provider. When you make or restore a purchase, RevenueCat processes purchase-related information such as the store transaction/receipt, product identifiers, subscription status, country, and a randomly generated app user identifier. RevenueCat does <strong>not</strong> receive your name or health data. See RevenueCat's privacy policy: <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a>. Apple's and Google's handling of purchases is governed by their respective privacy policies.</p>
 
-<h2>5. What we do NOT do</h2>
+<h2>5. Optional meal photo analysis</h2>
+<p>If you use meal photo analysis, the App sends the photo you choose to <strong>xAI</strong> (Grok), which estimates the foods, portion size and calories. From version 1.4, the App asks for your permission before the first photo is sent.</p>
+<ul>
+  <li><strong>What is sent:</strong> the photo and your app language. Your diary, profile and health data are not sent.</li>
+  <li><strong>How it is sent:</strong> from version 1.4, through our relay server hosted by <strong>Cloudflare, Inc.</strong> Earlier versions send the photo to xAI directly.</li>
+  <li><strong>What our relay keeps:</strong> it does not store the photo. To apply usage limits it stores a count of scans for your random app user identifier, and, for free users, a count for your IP address, which is deleted within about 48 hours. It checks your subscription status with RevenueCat using the same identifier. We do not pass that identifier to xAI.</li>
+  <li><strong>At xAI:</strong> we ask xAI not to store the request for later retrieval. xAI and Cloudflare handle data under their own policies: <a href="https://x.ai/legal/privacy-policy">xAI</a>, <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>.</li>
+</ul>
+<p>We do not use meal photos for advertising. You can always log food by search or barcode instead. Please avoid photographing people or documents.</p>
+
+<h2>6. Other optional services</h2>
+<ul>
+  <li><strong>Apple Health:</strong> with your permission, the App reads data you allow (such as steps, sleep, heart rate and weight) and can save water and weight. We do not use Apple Health data for advertising and it is not sent to us.</li>
+  <li><strong>iCloud backup:</strong> if you turn on or run a backup, your data is saved to your own iCloud account. We cannot access it.</li>
+  <li><strong>Food search and barcodes:</strong> your search text or the barcode is sent to <a href="https://world.openfoodfacts.org/privacy">Open Food Facts</a>.</li>
+  <li><strong>Exercise search:</strong> your search text is sent to <a href="https://wger.de">wger</a>.</li>
+  <li><strong>Weather:</strong> the city you choose and its coordinates are sent to <a href="https://open-meteo.com/en/terms">Open-Meteo</a>. The App does not read your GPS location.</li>
+</ul>
+<p>Like any website, these services also see your IP address.</p>
+
+<h2>7. What we do NOT do</h2>
 <ul>
   <li>We do <strong>not</strong> have accounts, logins, or cloud profiles.</li>
   <li>We do <strong>not</strong> use third-party advertising networks.</li>
@@ -66,22 +86,22 @@
   <li>We do <strong>not</strong> track you across other apps or websites.</li>
 </ul>
 
-<h2>6. Backups you create</h2>
+<h2>8. Backups you create</h2>
 <p>If you use an export/backup feature, the resulting file is created under your control and saved where you choose. You are responsible for the security of any backup files you export and share. The App does not upload backups to us.</p>
 
-<h2>7. Children's privacy</h2>
+<h2>9. Children's privacy</h2>
 <p>Healnest is not directed to children under 13 (or the minimum age required in your country). We do not knowingly collect personal information from children.</p>
 
-<h2>8. Your rights</h2>
-<p>Because your data lives on your device, you are in direct control of it. You can view, edit, or delete your entries at any time, and you can remove all data by clearing it in settings or uninstalling the App. If you have questions about your rights under laws such as the GDPR or CCPA, contact us using the details below.</p>
+<h2>10. Your rights</h2>
+<p>Because your data lives on your device, you are in direct control of it. You can view, edit, or delete your entries at any time, and you can remove all data by clearing it in settings or uninstalling the App. A backup in your iCloud must be deleted separately. To have your scan count removed from our relay, contact us. If you have questions about your rights under laws such as the GDPR or CCPA, contact us using the details below.</p>
 
-<h2>9. Health disclaimer</h2>
+<h2>11. Health disclaimer</h2>
 <p>Healnest is a wellness and self-tracking tool. It is <strong>not a medical device</strong> and does not provide medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional regarding any health concern.</p>
 
-<h2>10. Changes to this policy</h2>
+<h2>12. Changes to this policy</h2>
 <p>We may update this Privacy Policy from time to time. Material changes will be reflected by updating the “Last updated” date above.</p>
 
-<h2>11. Contact</h2>
+<h2>13. Contact</h2>
 <p>Developer: <strong>Alisher Hakimov</strong><br>
 Email: <a href="mailto:hakimovalisher2019@gmail.com">hakimovalisher2019@gmail.com</a></p>
 
